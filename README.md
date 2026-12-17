@@ -14,6 +14,8 @@ RTSim is a Python module for simulating the inertial outputs of rotational testb
 
 ## Where to Get Help
 
+Documentation for RTSim is available on [Read the Docs][https://rtsim.readthedocs.io/en/latest/?badge=latest].
+
 If you're having trouble with RTSim, or just want to ask a question,
 head on over to [our issue board][issues].  If a quick search doesn't yield
 what you're looking for, feel free to file an issue.
